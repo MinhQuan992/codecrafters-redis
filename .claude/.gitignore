@@ -1,0 +1,4 @@
+settings.local.json
+sessions/
+todos/
+scheduled_tasks.*
