@@ -13,6 +13,7 @@ void main() {
         serverSocket.setReuseAddress(true);
         // Wait for connection from client.
         clientSocket = serverSocket.accept();
+        clientSocket.getOutputStream().write("+PONG\r\n".getBytes());
     } catch (IOException e) {
         IO.println("IOException: " + e.getMessage());
     } finally {
